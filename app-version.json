@@ -1,1 +1,8 @@
-{"apkUrl":"https://amir-dastyar-proxy.amirking24le.workers.dev/api/apk","changelog":"🔗 دانلود از مرورگر از گیت‌هاب Release انجام می‌شه\n✨ کارت‌های صفحه اصلی لوکس و شیشه‌ای شدند\n🖼️ لوگوی صفحهٔ خوش‌آمدگویی، لوگوی اصلی برنامه شد\n🌫️ پس‌زمینهٔ پشت پنجره‌های تمام‌صفحه مثل پنجره‌های عادی شد","sizeMB":6.77,"versionCode":457,"versionName":"3.43.15"}
+{
+  "versionName": "3.43.16",
+  "versionCode": 458,
+  "apkUrl": "https://amir-dastyar-proxy.amirking24le.workers.dev/api/apk",
+  "changelog": "⚡ لگ اسکرول صفحهٔ اصلی رفع شد\n🔒 صفحهٔ اصلی پشت پنجره‌ها دیگر اسکرول نمی‌شود\n🧹 متن «در حال باز کردن نصب‌کننده» حذف شد",
+  "force": false,
+  "sizeMB": 6.77
+}
