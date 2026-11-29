@@ -40,6 +40,12 @@
 
 اندروید ۷ به بالا.
 
+### 🖥️ نسخهٔ ویندوز
+
+- نسخهٔ ویندوز برنامه هم موجود است: فایل نصب‌کنندهٔ `AMIR-Dastyar-Windows-Setup-1.0.0.exe` را اجرا کنید؛ میانبر روی دسکتاپ ساخته می‌شود.
+- همان صفحهٔ اصلی اندروید، با ظاهر مخصوص ویندوز (پنجرهٔ دسکتاپ، نوار عنوان استاندارد، تم روشن/تیرهٔ سیستم).
+- نیازمندی: ویندوز ۱۰ یا ۱۱، نسخهٔ ۶۴ بیتی. قفل اثر انگشت و پوش در نسخهٔ ویندوز وجود ندارد.
+
 > نسخهٔ وب برنامه هم به‌صورت یک صفحهٔ ثابت در همین مخزن هست — فایل `index.html` را باز کنید.
 
 ---
@@ -79,5 +85,11 @@ All your data (notes, expenses, chats and settings) is stored only on your own p
 ### 📱 Requirements
 
 Android 7 and above.
+
+### 🖥️ Windows Version
+
+- A Windows version is also available: run the installer `AMIR-Dastyar-Windows-Setup-1.0.0.exe`; it creates a desktop shortcut.
+- Same home page as the Android app, with a native Windows look (desktop window, standard title bar, system light/dark theme).
+- Requirements: Windows 10 or 11, 64-bit. Fingerprint lock and push notifications are not available in the Windows version.
 
 > A web version of the app is also included in this repository as a single static page — open `index.html` to use it.
