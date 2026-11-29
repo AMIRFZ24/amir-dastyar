@@ -1,8 +1,8 @@
 {
-  "versionName": "3.43.16",
-  "versionCode": 458,
+  "versionName": "3.43.17",
+  "versionCode": 459,
   "apkUrl": "https://amir-dastyar-proxy.amirking24le.workers.dev/api/apk",
-  "changelog": "⚡ لگ اسکرول صفحهٔ اصلی رفع شد\n🔒 صفحهٔ اصلی پشت پنجره‌ها دیگر اسکرول نمی‌شود\n🧹 متن «در حال باز کردن نصب‌کننده» حذف شد",
+  "changelog": "🗂️ چیدمان کارتی یکدست در همهٔ پنجره‌ها شد",
   "force": false,
   "sizeMB": 6.77
 }
