@@ -1,8 +1,1 @@
-{
-  "versionName": "3.43.17",
-  "versionCode": 459,
-  "apkUrl": "https://amir-dastyar-proxy.amirking24le.workers.dev/api/apk",
-  "changelog": "🗂️ چیدمان کارتی یکدست در همهٔ پنجره‌ها شد",
-  "force": false,
-  "sizeMB": 6.77
-}
+{"apkUrl":"https://amir-dastyar-proxy.amirking24le.workers.dev/api/apk","changelog":"⬜ پس‌زمینهٔ صفحهٔ اصلی سفید/مشکی خالص شد\n🗑️ چت هوش مصنوعی کاملاً حذف شد\n🧹 آیکون‌های رنگی از گزینه‌های تم حذف شد\n🔐 قفل اثر انگشت به یک ردیف با کلید تبدیل شد","force":false,"sizeMB":6.75,"versionCode":460,"versionName":"3.43.18"}
